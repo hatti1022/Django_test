@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>HiwadaResort</title>
+        <link
+            rel="stylesheet"
+            type="text/css"
+            href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"
+        />
+        <link
+            rel="stylesheet"
+            type="text/css"
+            href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick-theme.css"
+        />
+        <link
+            rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css"
+        />
+        <link rel="stylesheet" href="../css/style.css" />
+        <link
+            rel="stylesheet"
+            href="https://unpkg.com/ress/dist/ress.min.css"
+        />
+    </head>
+
+    <body>
+        <div id="loading"></div>
+        <header>
+            <nav class="container">
+                <a class="web__logo" href="#">
+                    <img src="../img/web_logo.png" alt="web__logo" />
+                </a>
+                <ul class="navi__list">
+                    <li>
+                        <a class="navi__btn sp__header" href="booking.html"
+                            >予約
+                            <img class="svg" src="../img/calendar.svg" alt=""
+                        /></a>
+                    </li>
+                    <li>
+                        <a class="navi__btn" href="#" id="menu__btn"
+                            >MENU <img class="svg" src="../img/menu.svg" alt=""
+                        /></a>
+                    </li>
+                </ul>
+            </nav>
+            <div class="menu--mask">
+                <div class="info container">
+                    <ul class="info__top">
+                        <li class="info__top--item spa">
+                            <a class="rink" href="spa.html">温泉</a>
+                        </li>
+                        <li class="info__top--item active">
+                            <a class="rink" href="active.html">体験</a>
+                        </li>
+                        <li class="info__top--item gallery">
+                            <a class="rink" href="gallery.html">芸術</a>
+                        </li>
+                        <li class="info__top--item facility">
+                            <a class="rink" href="facility.html">施設</a>
+                        </li>
+                        <li class="info__top--item visit">
+                            <a class="rink" href="visit.html">宿泊</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </header>
+        <main class="booking__page">
+            <ul class="leaf">
+                <li><img src="../img/leaf.svg" alt="" /></li>
+                <li><img src="../img/leaf.svg" alt="" /></li>
+                <li><img src="../img/leaf.svg" alt="" /></li>
+                <li><img src="../img/leaf.svg" alt="" /></li>
+                <li><img src="../img/leaf.svg" alt="" /></li>
+                <li><img src="../img/leaf.svg" alt="" /></li>
+                <li><img src="../img/leaf.svg" alt="" /></li>
+                <li><img src="../img/leaf.svg" alt="" /></li>
+            </ul>
+
+            <section class="booking back--Color container">
+                <h2 class="title">
+                    予約<span class="sub--title">booking</span>
+                </h2>
+                <form action="" method="get">
+                    <dl>
+                        <dt>
+                            <label for="booking__list">
+                                プラン <span class="required">必須</span>
+                            </label>
+                        </dt>
+                        <dd>
+                            <input
+                                type="button"
+                                id="booking__list"
+                                class="btn__modal--open"
+                                value="プランを選ぶ"
+                                data-selected-value=""
+                            />
+                        </dd>
+                        <dt>
+                            <label for="bookingPeople">
+                                人数 <span class="required">必須</span>
+                            </label>
+                        </dt>
+                        <dd>
+                            <select
+                                name="bookingPeople"
+                                id="bookingPeople"
+                                required
+                            >
+                                <option value="1">1人</option>
+                                <option value="2">2人</option>
+                                <option value="3">3人</option>
+                                <option value="4">4人</option>
+                            </select>
+                        </dd>
+                        <dt>
+                            <label for="days">
+                                日付 <span class="required">必須</span>
+                            </label>
+                        </dt>
+                        <dd><input type="date" id="days" /></dd>
+                        <div class="submit--area">
+                            <div class="price__box">
+                                <p id="totalPriceDisplay" class="total-price">
+                                    合計金額: <span>¥0</span>
+                                </p>
+                            </div>
+                            <input
+                                type="submit"
+                                id="submit-alert"
+                                value="予約する"
+                                required
+                            />
+                        </div>
+                    </dl>
+                    <section id="myModal" class="modal">
+                        <div class="modal-content">
+                            <h2 class="title">
+                                プラン選択
+                                <span class="sub--title">booking</span>
+                            </h2>
+                            <ul>
+                                <li>
+                                    <button
+                                        type="button"
+                                        class="choice-btn"
+                                        data-choice="素泊りプラン"
+                                        data-value="standard"
+                                        data-price="38000"
+                                    >
+                                        <div class="img--box">
+                                            <img
+                                                src="../img/visit4.jpg"
+                                                alt=""
+                                            />
+                                        </div>
+                                        <p>
+                                            素泊まりプラン
+                                            <span class="plan">¥38,000</span>
+                                        </p>
+                                    </button>
+                                </li>
+                                <li>
+                                    <button
+                                        type="button"
+                                        class="choice-btn"
+                                        data-choice="遊び放題プラン"
+                                        data-value="middle"
+                                        data-price="58000"
+                                    >
+                                        <div class="img--box">
+                                            <img
+                                                src="../img/active5.jpg"
+                                                alt=""
+                                            />
+                                        </div>
+                                        <p>
+                                            遊び放題プラン
+                                            <span class="plan">¥58,000</span>
+                                        </p>
+                                    </button>
+                                </li>
+                                <li>
+                                    <button
+                                        type="button"
+                                        class="choice-btn"
+                                        data-choice="1日満喫プラン"
+                                        data-value="premium"
+                                        data-price="98000"
+                                    >
+                                        <div class="img--box">
+                                            <img src="../img/spa.jpg" alt="" />
+                                        </div>
+                                        <p>
+                                            1日満喫プラン
+                                            <span class="plan">¥98,000</span>
+                                        </p>
+                                    </button>
+                                </li>
+                            </ul>
+                        </div>
+                    </section>
+                </form>
+            </section>
+        </main>
+        <footer>
+            <div class="info container">
+                <ul class="info__top">
+                    <li class="info__top--item spa">
+                        <a class="rink" href="spa.html">温泉</a>
+                    </li>
+                    <li class="info__top--item active">
+                        <a class="rink" href="active.html">体験</a>
+                    </li>
+                    <li class="info__top--item gallery">
+                        <a class="rink" href="gallery.html">芸術</a>
+                    </li>
+                    <li class="info__top--item facility">
+                        <a class="rink" href="facility.html">施設</a>
+                    </li>
+                    <li class="info__top--item visit">
+                        <a class="rink" href="visit.html">宿泊</a>
+                    </li>
+                </ul>
+                <div class="info__middle back--color">
+                    <h3 class="web__logo">
+                        <img src="../img/web_logo.png" alt="" />
+                    </h3>
+                    <p>〒443-0000<br />愛知県蒲郡市檜皮町</p>
+                    <dl class="info__middle--days">
+                        <dt>チェックイン</dt>
+                        <dd>13:00</dd>
+                        <dt>チェックアウト</dt>
+                        <dd>10:00</dd>
+                    </dl>
+                    <a class="info__middle--btn" href="booking.html">
+                        <img
+                            class="svg"
+                            src="../img/bed2.svg"
+                            alt=""
+                        />ご宿泊予約</a
+                    >
+                    <p>
+                        公式サイトではどの予約サイトよりも優先して空室を販売しています。
+                    </p>
+                </div>
+
+                <ul class="info__end">
+                    <li>
+                        <a href="about.html">コンセプト</a>
+                    </li>
+                    <li>
+                        <a href="access.html">アクセス</a>
+                    </li>
+                    <li>
+                        <a href="news.html">お知らせ</a>
+                    </li>
+                    <li>
+                        <a href="contact.html">お問合せ</a>
+                    </li>
+                </ul>
+            </div>
+            <h4 class="copyright container">
+                &copy; 2024 Hiwada Resort Co. All rights reserved.
+            </h4>
+        </footer>
+        <script
+            src="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.js"
+            defer
+        ></script>
+        <script
+            src="https://cdn.jsdelivr.net/npm/flatpickr/dist/l10n/ja.js"
+            defer
+        ></script>
+        <script
+            src="https://code.jquery.com/jquery-3.7.1.min.js"
+            defer
+        ></script>
+        <script
+            src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"
+            defer
+        ></script>
+        <script src="../js/main.js" defer></script>
+    </body>
+</html>
